@@ -85,8 +85,7 @@ public class EnviarCorte {
 
     private static String saldoTienda(java.lang.String json) {
         try {
-            org.tempuri.Pos service = new org.tempuri.Pos();
-            org.tempuri.PosSoap port = service.getPosSoap();
+            org.tempuri.PosSoap port = WebService.ClienteWs.pos();
             return port.saldoTienda(json);
         } catch (Exception x) {
             System.out.print(x.toString());
@@ -135,8 +134,7 @@ public class EnviarCorte {
 
     private static String clientePOS(java.lang.String json) {
         try {
-            org.tempuri.Pos service = new org.tempuri.Pos();
-            org.tempuri.PosSoap port = service.getPosSoap();
+            org.tempuri.PosSoap port = WebService.ClienteWs.pos();
             return port.clientePOS(json);
         } catch (Exception x) {
             return "";
@@ -283,8 +281,7 @@ public class EnviarCorte {
 
     private static String resumenVenta(java.lang.String json) {
         try {
-            org.tempuri.Pos service = new org.tempuri.Pos();
-            org.tempuri.PosSoap port = service.getPosSoap();
+            org.tempuri.PosSoap port = WebService.ClienteWs.pos();
             return port.resumenVenta(json);
         } catch (Exception x) {
             System.out.println("excepcio ws: " + x.toString());
@@ -692,8 +689,7 @@ public class EnviarCorte {
 
     private static String insertarClientePos(java.lang.String json) {
         try {
-            org.tempuri.Pos service = new org.tempuri.Pos();
-            org.tempuri.PosSoap port = service.getPosSoap();
+            org.tempuri.PosSoap port = WebService.ClienteWs.pos();
             return port.insertarClientePos(json);
         } catch (Exception x) {
             return "Error";
@@ -774,8 +770,7 @@ public class EnviarCorte {
 
     private static String insertarTiempoCertificacion(java.lang.String json) {
         try {
-            org.tempuri.Pos service = new org.tempuri.Pos();
-            org.tempuri.PosSoap port = service.getPosSoap();
+            org.tempuri.PosSoap port = WebService.ClienteWs.pos();
             return port.insertarTiempoCertificacion(json);
         } catch (Exception x) {
             System.err.print(x.toString());
@@ -838,8 +833,7 @@ public class EnviarCorte {
 
     private static String insertarAnticipos(java.lang.String json) {
         try {
-            org.tempuri.Pos service = new org.tempuri.Pos();
-            org.tempuri.PosSoap port = service.getPosSoap();
+            org.tempuri.PosSoap port = WebService.ClienteWs.pos();
             return port.insertarAnticipos(json);
         } catch (Exception x) {
             System.err.print("Sincronizar Anticipos  " + x.toString());
@@ -917,8 +911,7 @@ public class EnviarCorte {
 
     private static String insertarOrdenesCafe(java.lang.String json) {
         try {
-            org.tempuri.Pos service = new org.tempuri.Pos();
-            org.tempuri.PosSoap port = service.getPosSoap();
+            org.tempuri.PosSoap port = WebService.ClienteWs.pos();
             return port.insertarOrdenesCafe(json);
         } catch (Exception x) {
             System.err.print(x.toString());
@@ -1002,8 +995,7 @@ public class EnviarCorte {
 
     private static String cuboCliente(java.lang.String json) {
         try {
-            org.tempuri.Pos service = new org.tempuri.Pos();
-            org.tempuri.PosSoap port = service.getPosSoap();
+            org.tempuri.PosSoap port = WebService.ClienteWs.pos();
             return port.cuboCliente(json);
         } catch (Exception x) {
             System.err.print("Error en cubo cliente " + x.toString());
@@ -1087,8 +1079,7 @@ public class EnviarCorte {
 
     private static String insertarOrdenCafeGuarnicion(java.lang.String json) {
         try {
-            org.tempuri.Pos service = new org.tempuri.Pos();
-            org.tempuri.PosSoap port = service.getPosSoap();
+            org.tempuri.PosSoap port = WebService.ClienteWs.pos();
             return port.insertarOrdenCafeGuarnicion(json);
         } catch (Exception x) {
             System.err.print(x.toString());
@@ -1171,8 +1162,7 @@ public class EnviarCorte {
 
     private static String insertarFacturaAnulada(java.lang.String json) {
         try{
-        org.tempuri.Pos service = new org.tempuri.Pos();
-        org.tempuri.PosSoap port = service.getPosSoap();
+        org.tempuri.PosSoap port = WebService.ClienteWs.pos();
         return port.insertarFacturaAnulada(json);
         }catch(Exception x){
         

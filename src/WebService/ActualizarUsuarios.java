@@ -375,8 +375,7 @@ public class ActualizarUsuarios {
 
     private static String obtenerUsuarios() {
         try {
-            org.tempuri.Pos service = new org.tempuri.Pos();
-            org.tempuri.PosSoap port = service.getPosSoap();
+            org.tempuri.PosSoap port = WebService.ClienteWs.pos();
             return port.obtenerUsuarios();
         } catch (Exception x) {
             return "";

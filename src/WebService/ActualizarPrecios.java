@@ -575,8 +575,7 @@ public class ActualizarPrecios {
 
     private static String actualizar() {
         try {
-            org.tempuri.Sumacorte service = new org.tempuri.Sumacorte();
-            org.tempuri.SumacorteSoap port = service.getSumacorteSoap();
+            org.tempuri.SumacorteSoap port = WebService.ClienteWs.sumacorte();
             return port.actualizar();
         } catch (Exception x) {
             return "";
@@ -585,8 +584,7 @@ public class ActualizarPrecios {
 
     private static String consulta() {
         try {
-            org.tempuri.Sumacorte service = new org.tempuri.Sumacorte();
-            org.tempuri.SumacorteSoap port = service.getSumacorteSoap();
+            org.tempuri.SumacorteSoap port = WebService.ClienteWs.sumacorte();
             return port.consulta();
         } catch (Exception x) {
             return "";
@@ -596,8 +594,7 @@ public class ActualizarPrecios {
 
     private static String limpiarBD(java.lang.String json) {
         try {
-            org.tempuri.Pos service = new org.tempuri.Pos();
-            org.tempuri.PosSoap port = service.getPosSoap();
+            org.tempuri.PosSoap port = WebService.ClienteWs.pos();
             return port.limpiarBD(json);
         } catch (Exception x) {
             return "";
@@ -606,8 +603,7 @@ public class ActualizarPrecios {
 
     private static String obtenerClientesPos() {
         try {
-            org.tempuri.Sumacorte service = new org.tempuri.Sumacorte();
-            org.tempuri.SumacorteSoap port = service.getSumacorteSoap();
+            org.tempuri.SumacorteSoap port = WebService.ClienteWs.sumacorte();
             return port.obtenerClientesPos();
         } catch (Exception x) {
             return "";
