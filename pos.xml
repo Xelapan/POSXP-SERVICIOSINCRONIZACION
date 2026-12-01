@@ -30,5 +30,19 @@
 
    
 
+    <property>
+        <key>wsAppId</key>
+        <value>pos-sincronizador</value>
+    </property>
+
+    <property>
+        <key>wsSecreto</key>
+        <value>lzxcmvnbqw</value>
+    </property>
+
+    <property>
+        <key>wsUrl</key>
+        <value>https://ws.xelapan.net</value>
+    </property>
 </js2>
 
